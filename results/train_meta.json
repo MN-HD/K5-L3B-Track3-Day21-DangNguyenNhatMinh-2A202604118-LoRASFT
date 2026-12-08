@@ -1,0 +1,147 @@
+{
+ "config": {
+  "model_id": "Qwen/Qwen3-0.6B",
+  "contracts": [
+   "tool"
+  ],
+  "r": 16,
+  "alpha": 32,
+  "dropout": 0.05,
+  "target_modules": "all-linear",
+  "lr": 0.0002,
+  "epochs": 1.0,
+  "effective_batch": 8,
+  "batch_size": null,
+  "max_length": 1536,
+  "warmup_steps": 10,
+  "seed": 21,
+  "max_rows": null,
+  "out": "adapters/n21-lora",
+  "data": null,
+  "mask": "last"
+ },
+ "device": {
+  "device": "cuda",
+  "precision": "fp16",
+  "note": "Tesla T4: compute 7.x < 8.0 → fp16 (bf16 would be emulated)"
+ },
+ "dataset": {
+  "read": 1058,
+  "after_verdict_filter": 782,
+  "after_dedupe": 727,
+  "rows": 1040,
+  "tokens": 1118648,
+  "supervised_tokens": 34400,
+  "supervised_share": 0.0308
+ },
+ "trainable_params": 10092544,
+ "total_params": 606142464,
+ "steps": 130,
+ "wall_s": 778.8,
+ "loss_log": [
+  {
+   "step": 5,
+   "loss": 0.6457
+  },
+  {
+   "step": 10,
+   "loss": 0.3379
+  },
+  {
+   "step": 15,
+   "loss": 0.2033
+  },
+  {
+   "step": 20,
+   "loss": 0.089
+  },
+  {
+   "step": 25,
+   "loss": 0.0505
+  },
+  {
+   "step": 30,
+   "loss": 0.0116
+  },
+  {
+   "step": 35,
+   "loss": 0.0092
+  },
+  {
+   "step": 40,
+   "loss": 0.028
+  },
+  {
+   "step": 45,
+   "loss": 0.0081
+  },
+  {
+   "step": 50,
+   "loss": 0.0218
+  },
+  {
+   "step": 55,
+   "loss": 0.0139
+  },
+  {
+   "step": 60,
+   "loss": 0.0032
+  },
+  {
+   "step": 65,
+   "loss": 0.0033
+  },
+  {
+   "step": 70,
+   "loss": 0.0034
+  },
+  {
+   "step": 75,
+   "loss": 0.0101
+  },
+  {
+   "step": 80,
+   "loss": 0.0224
+  },
+  {
+   "step": 85,
+   "loss": 0.0169
+  },
+  {
+   "step": 90,
+   "loss": 0.0171
+  },
+  {
+   "step": 95,
+   "loss": 0.0036
+  },
+  {
+   "step": 100,
+   "loss": 0.0028
+  },
+  {
+   "step": 105,
+   "loss": 0.0017
+  },
+  {
+   "step": 110,
+   "loss": 0.004
+  },
+  {
+   "step": 115,
+   "loss": 0.0027
+  },
+  {
+   "step": 120,
+   "loss": 0.0033
+  },
+  {
+   "step": 125,
+   "loss": 0.0022
+  },
+  {
+   "step": 130,
+   "loss": 0.0052
+  }
+ ]
+}

@@ -1,27 +1,13 @@
 # LAB 21 · Nhóm
 
-Tên nhóm: [điền] · Lớp: [L3A / L3B] · Repo: [điền tên repo theo SUBMISSION.md]
+Tên nhóm: Dang Nguyen Nhat Minh · Lớp: L3B · Repo: `K5-L3B-Track3-Day21-DangNguyenNhatMinh-2A202604118-LoRASFT`
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | [điền] (trưởng nhóm) | [điền] | [điền] | [có / chưa] |
-| 2 | [điền] | [điền] | [điền] | [có / chưa] |
-| 3 | [điền] | [điền] | [điền] | [có / chưa] |
+| 1 | Dang Nguyen Nhat Minh | 2A202604118 | Trưởng nhóm, thành viên duy nhất | Chưa |
 
-Nhóm 1 người chỉ cần điền dòng 1. Xoá các dòng không dùng.
+## DangNguyenNhatMinh-2A202604118
 
-# Cá nhân
-
-Mỗi thành viên có một mục, đặt tên theo mẫu `## HoVaTen-MSSV` (không dấu).
-
-## NguyenVanA-2201234
-
-- Checkpoint đã làm: [CP1 / CP2 / CP3 / CP4]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
-
-## HoVaTen-MSSV
-
-- Checkpoint đã làm: [điền]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
+- Checkpoint đã làm: CP1, CP2, CP3, CP4.
+- Đã làm gì: Kiểm tra mask, chạy smoke test và huấn luyện LoRA. Chạy đánh giá base và adapter trên cùng tập dev, kiểm tra SQL, xuất ba bản GGUF và chạy lại tập con dev.
+- Đóng góp: 100%.
